@@ -1,0 +1,96 @@
+.ledger .toolbar {
+  align-items: end;
+}
+.ledger .toolbar input[type='search'] {
+  width: 210px;
+}
+.ledger .card {
+  overflow: auto;
+}
+.ledger table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ledger th,
+.ledger td {
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 500;
+}
+.ledger thead th {
+  background: #fcfcfd;
+  color: var(--muted);
+  font-size: 13px;
+}
+.ledger tr:last-child > * {
+  border-bottom: none;
+}
+.ledger tr > :first-child {
+  text-align: left;
+}
+.ledger td:first-child {
+  white-space: normal;
+  min-width: 165px;
+  overflow-wrap: anywhere;
+}
+.ledger td button {
+  justify-content: start;
+  text-align: left;
+  font-weight: 600;
+}
+.ledger td button:hover {
+  color: var(--orange);
+}
+.ledger .balance > * {
+  background: #fafbfc;
+  font-weight: 600;
+}
+.ledger .received {
+  color: #12805a;
+}
+.ledger small {
+  margin-top: 6px;
+  display: block;
+}
+.ledger h2 {
+  margin: 26px 0 14px;
+}
+.tax-preview {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background: #f4f6f9;
+  padding: 14px;
+  border-radius: 10px;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tax-preview b {
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+.project-tabs .switch {
+  flex-wrap: wrap;
+}
+@media (max-width: 700px) {
+  .ledger td,
+  .ledger th {
+    padding: 12px 9px;
+    font-size: 12px;
+  }
+  .ledger .toolbar > label {
+    width: 47%;
+  }
+  .ledger .toolbar input[type='search'] {
+    width: 100%;
+  }
+  .project-tabs .switch button {
+    padding: 6px 7px;
+    font-size: 12px;
+  }
+}
